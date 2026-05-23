@@ -1,0 +1,9 @@
+﻿*.class
+*.jar
+*.zip
+.DS_Store
+.idea/
+*.iml
+out/
+target/
+oops.java/src/con.java
